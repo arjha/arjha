@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @arjha
-- 👀 I’m interested in ...UI development
-- 🌱 I’m currently learning ... React
-- 💞️ I’m looking to collaborate on ... anything in UI
+- 👀 I’m interested in ...System Architecture, solution Architecture, AI Solutions, AI SDLC
+- 🌱 I’m currently learning ... Anything related to come up with best solution 
+- 💞️ I’m looking to collaborate on ... Anything on Pro-Code solution, AI solution
 - 📫 How to reach me ... ashutosh.ranjan667@gmail.com
 
 <!---
